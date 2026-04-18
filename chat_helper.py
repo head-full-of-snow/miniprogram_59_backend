@@ -153,9 +153,9 @@ chat_agent = Chat_agent()
 if __name__ == '__main__':
     # 7588471857893244938 北京化工大学
     # 7619310356497973286 多智能体系统
-    agent_id = "7619310356497973286"
+    agent_id = "7628750479685976079"
     conversation_id = "7553567196137816091"
-    content = "泡鸭爪多少钱一个"
+    content = "你好"
     instruction = ""  # !!!!!!该变量会导致原本在coze上预设的系统提示词（指令）被覆盖
     for chunk in chat_agent.ask(instruction='', content=content, agent_id=agent_id, conversation_id="", user_id=""):
 
@@ -163,3 +163,4 @@ if __name__ == '__main__':
     # print(chat_agent.check_chat_detail_list(conversation_id="7553567196137816091", chat_id="7556538400511508515"))
     # print(chat_agent.cancel_chat(
     #     conversation_id="7553567196137816091", chat_id="7556538400511508515"))
+    # 7628750479685976079 是或不是
